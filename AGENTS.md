@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Formal Model Checking Skill
 
@@ -39,4 +39,4 @@ Default tests use the standard library and make no model or grader calls.
 - Call reusable Netresearch workflows at `@main`, as required by organization
   policy; keep third-party actions pinned to full commit hashes.
 - Version changes start in `plugin.json`; regenerate the Claude manifest.
-- Code is MIT; content is CC-BY-SA-4.0, attributed to Netresearch DTT GmbH.
+- Code is MIT; content is CC-BY-SA-4.0, attributed to Lufox Digital GmbH.

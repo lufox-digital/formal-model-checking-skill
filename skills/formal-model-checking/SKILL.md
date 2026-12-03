@@ -1,11 +1,11 @@
 ---
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 name: formal-model-checking
 description: "Use when checking finite-state specifications of concurrency, persistence, retries or recovery; when asked for model checking or TLA+/TLC; or when systematic exploration of interleavings and failures is needed for a specific invariant. Not for routine unit tests, ordinary bug fixes or whole-program proof claims."
 license: "(MIT AND CC-BY-SA-4.0). See LICENSE-MIT and LICENSE-CC-BY-SA-4.0"
 metadata:
-  author: Netresearch DTT GmbH
+  author: Lufox Digital GmbH
   version: "1.0.0"
   repository: https://github.com/netresearch/formal-model-checking-skill
 ---

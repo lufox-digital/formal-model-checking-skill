@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 interface:
   display_name: "Formal Model Checking"
   short_description: "Check concurrency and recovery claims with state models"
