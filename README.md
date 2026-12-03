@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Formal Model Checking
 
@@ -131,7 +131,8 @@ through a related pull request.
 
 Code and configuration: [MIT](LICENSE-MIT).
 Skill content and documentation: [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0).
-Copyright Netresearch DTT GmbH.
+
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)
 
 ## German summary
 
