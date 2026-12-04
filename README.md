@@ -86,7 +86,7 @@ project's testing workflow. A design review can finish with a counterexample.
 After the initial skill and catalog pull requests merge:
 
 ```text
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install formal-model-checking@netresearch-claude-code-marketplace
 ```
 
