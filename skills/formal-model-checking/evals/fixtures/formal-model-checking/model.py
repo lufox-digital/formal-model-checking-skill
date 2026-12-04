@@ -34,7 +34,7 @@ def audited(state):
 
 def explore():
     initial = State()
-    pending = deque([(initial, ())])
+    pending: deque[tuple[State, tuple[str, ...]]] = deque([(initial, ())])
     seen = {initial}
     while pending:
         state, trace = pending.popleft()

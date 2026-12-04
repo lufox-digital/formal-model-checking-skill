@@ -89,8 +89,14 @@ class FixtureSanityTest(unittest.TestCase):
             self.assertIn("Ran 2 tests", result.stderr)
 
     def test_stepwise_unsafe_protocol_has_the_intended_counterexample(self):
-        initial = ("start", (), frozenset())
-        pending = deque([(initial, ())])
+        initial: tuple[str, tuple[str, ...], frozenset[str]] = (
+            "start",
+            (),
+            frozenset(),
+        )
+        pending: deque[
+            tuple[tuple[str, tuple[str, ...], frozenset[str]], tuple[str, ...]]
+        ] = deque([(initial, ())])
         seen = {initial}
         counterexample = None
         while pending:
