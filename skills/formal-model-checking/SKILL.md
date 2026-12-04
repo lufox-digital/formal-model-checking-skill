@@ -7,7 +7,7 @@ license: "(MIT AND CC-BY-SA-4.0). See LICENSE-MIT and LICENSE-CC-BY-SA-4.0"
 metadata:
   author: Lufox Digital GmbH
   version: "1.0.0"
-  repository: https://github.com/netresearch/formal-model-checking-skill
+  repository: https://github.com/lufox-digital/formal-model-checking-skill
 ---
 
 # Formal Model Checking

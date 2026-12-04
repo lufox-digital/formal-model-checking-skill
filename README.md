@@ -5,7 +5,7 @@
 
 Check a concurrency, persistence or recovery guarantee with a small finite-state
 specification. Report the property, counterexamples, bounds and implementation
-evidence separately. A Netresearch agent skill for engineering teams.
+evidence separately. A Lufox agent skill for engineering teams.
 
 The package and catalog entry are proposed in their initial pull requests.
 Marketplace installation becomes available when those changes merge.
@@ -23,7 +23,7 @@ anti-rationalization guards. The targeted failure is accepting a checker result
 without validating its abstraction, reachability and negative controls.
 
 The workflow is grounded in the bounded model and real failure tests in
-[nr-vault's persistence change](https://github.com/netresearch/t3x-nr-vault/pull/480).
+[nr-vault's persistence change](https://github.com/lufox-digital/t3x-nr-vault/pull/480).
 [Eval cases](skills/formal-model-checking/evals/evals.json) define expected behavior;
 independent fixture tests check concrete model and database outcomes. These
 checks do not measure a general agent-quality improvement.
@@ -68,9 +68,9 @@ project's testing workflow. A design review can finish with a counterexample.
 
 ## Related skills
 
-- [Security Audit](https://github.com/netresearch/security-audit-skill): security claims and audit boundaries.
-- [TYPO3 Testing](https://github.com/netresearch/typo3-testing-skill): implementation and real database/process tests.
-- [Enterprise Readiness](https://github.com/netresearch/enterprise-readiness-skill): review evidence and quality gates.
+- [Security Audit](https://github.com/lufox-digital/security-audit-skill): security claims and audit boundaries.
+- [TYPO3 Testing](https://github.com/lufox-digital/typo3-testing-skill): implementation and real database/process tests.
+- [Enterprise Readiness](https://github.com/lufox-digital/enterprise-readiness-skill): review evidence and quality gates.
 
 ## Keywords
 
@@ -86,7 +86,7 @@ project's testing workflow. A design review can finish with a counterexample.
 After the initial skill and catalog pull requests merge:
 
 ```text
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install formal-model-checking@netresearch-claude-code-marketplace
 ```
 
@@ -114,17 +114,17 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 git diff --check
 ```
 
-CI uses Netresearch reusable skill, eval and test validators. Default tests use
+CI uses Lufox reusable skill, eval and test validators. Default tests use
 the Python standard library and make no model or grader calls. Their model and
 SQLite controls validate fixture sensitivity, with limits recorded in the tests.
 
 ## Contributing
 
 Open a pull request against
-[netresearch/formal-model-checking-skill](https://github.com/netresearch/formal-model-checking-skill).
+[netresearch/formal-model-checking-skill](https://github.com/lufox-digital/formal-model-checking-skill).
 Keep the skill self-contained and report executed checks. Distinguish fixture
 validity, skill selection and agent outcomes. Update discovery metadata in the
-[Netresearch catalog](https://github.com/netresearch/claude-code-marketplace)
+[Lufox catalog](https://github.com/lufox-digital/claude-code-marketplace)
 through a related pull request.
 
 ## License

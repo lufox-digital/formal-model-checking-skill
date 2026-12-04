@@ -17,7 +17,7 @@
     "ai-agent-skill": "skills/formal-model-checking/SKILL.md"
   },
   "support": {
-    "issues": "https://github.com/netresearch/formal-model-checking-skill/issues",
-    "source": "https://github.com/netresearch/formal-model-checking-skill"
+    "issues": "https://github.com/lufox-digital/formal-model-checking-skill/issues",
+    "source": "https://github.com/lufox-digital/formal-model-checking-skill"
   }
 }
